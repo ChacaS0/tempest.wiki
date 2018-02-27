@@ -6,8 +6,8 @@
 ## Installation
 ### From source (Github)
 #### Requirements
-* git
-* go (golang)
+* [git]("https://git-scm.com/")
+* [go (golang)]("https://golang.org/")
 #### Command
 ```bash
 go get -v -u github.com/ChacaS0/tempest
